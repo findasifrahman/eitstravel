@@ -29,7 +29,7 @@
         <div class="hero-scrim"></div>
         <div class="hero-copy reveal">
           <p class="eyebrow">Established 2011</p>
-          <h2>China travel expertise with a national service network.</h2>
+          <h2 style="color: antiquewhite;">China travel expertise with a national service network.</h2>
           <p>
             EITS Travel is built from Guangdong Guangda International Travel Service:
             a licensed outbound travel operator, China Top Ten Brand honoree, and
