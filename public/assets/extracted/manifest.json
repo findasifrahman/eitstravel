@@ -1,0 +1,1220 @@
+[
+  {
+    "page": 1,
+    "index": 1,
+    "file": "public/assets/extracted/page-01-image-01-800x800.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "page": 1,
+    "index": 3,
+    "file": "public/assets/extracted/page-01-image-03-1280x1185.jpg",
+    "width": 1280,
+    "height": 1185
+  },
+  {
+    "page": 1,
+    "index": 4,
+    "file": "public/assets/extracted/page-01-image-04-1180x1100.jpg",
+    "width": 1180,
+    "height": 1100
+  },
+  {
+    "page": 2,
+    "index": 1,
+    "file": "public/assets/extracted/page-02-image-01-1890x1063.jpg",
+    "width": 1890,
+    "height": 1063
+  },
+  {
+    "page": 2,
+    "index": 2,
+    "file": "public/assets/extracted/page-02-image-02-1781x131.jpg",
+    "width": 1781,
+    "height": 131
+  },
+  {
+    "page": 2,
+    "index": 3,
+    "file": "public/assets/extracted/page-02-image-03-1071x1745.jpg",
+    "width": 1071,
+    "height": 1745
+  },
+  {
+    "page": 2,
+    "index": 13,
+    "file": "public/assets/extracted/page-02-image-13-553x101.jpg",
+    "width": 553,
+    "height": 101
+  },
+  {
+    "page": 2,
+    "index": 14,
+    "file": "public/assets/extracted/page-02-image-14-248x102.jpg",
+    "width": 248,
+    "height": 102
+  },
+  {
+    "page": 3,
+    "index": 2,
+    "file": "public/assets/extracted/page-03-image-02-842x1230.jpg",
+    "width": 842,
+    "height": 1230
+  },
+  {
+    "page": 3,
+    "index": 3,
+    "file": "public/assets/extracted/page-03-image-03-462x231.jpg",
+    "width": 462,
+    "height": 231
+  },
+  {
+    "page": 4,
+    "index": 2,
+    "file": "public/assets/extracted/page-04-image-02-534x215.jpg",
+    "width": 534,
+    "height": 215
+  },
+  {
+    "page": 4,
+    "index": 3,
+    "file": "public/assets/extracted/page-04-image-03-346x137.jpg",
+    "width": 346,
+    "height": 137
+  },
+  {
+    "page": 4,
+    "index": 4,
+    "file": "public/assets/extracted/page-04-image-04-1353x852.jpg",
+    "width": 1353,
+    "height": 852
+  },
+  {
+    "page": 4,
+    "index": 5,
+    "file": "public/assets/extracted/page-04-image-05-1592x1125.jpg",
+    "width": 1592,
+    "height": 1125
+  },
+  {
+    "page": 4,
+    "index": 6,
+    "file": "public/assets/extracted/page-04-image-06-1598x1125.jpg",
+    "width": 1598,
+    "height": 1125
+  },
+  {
+    "page": 4,
+    "index": 7,
+    "file": "public/assets/extracted/page-04-image-07-472x453.jpg",
+    "width": 472,
+    "height": 453
+  },
+  {
+    "page": 5,
+    "index": 1,
+    "file": "public/assets/extracted/page-05-image-01-1238x741.jpg",
+    "width": 1238,
+    "height": 741
+  },
+  {
+    "page": 5,
+    "index": 2,
+    "file": "public/assets/extracted/page-05-image-02-346x134.jpg",
+    "width": 346,
+    "height": 134
+  },
+  {
+    "page": 6,
+    "index": 1,
+    "file": "public/assets/extracted/page-06-image-01-538x211.jpg",
+    "width": 538,
+    "height": 211
+  },
+  {
+    "page": 7,
+    "index": 2,
+    "file": "public/assets/extracted/page-07-image-02-1429x953.jpg",
+    "width": 1429,
+    "height": 953
+  },
+  {
+    "page": 7,
+    "index": 3,
+    "file": "public/assets/extracted/page-07-image-03-654x525.jpg",
+    "width": 654,
+    "height": 525
+  },
+  {
+    "page": 7,
+    "index": 4,
+    "file": "public/assets/extracted/page-07-image-04-827x550.jpg",
+    "width": 827,
+    "height": 550
+  },
+  {
+    "page": 7,
+    "index": 5,
+    "file": "public/assets/extracted/page-07-image-05-426x323.jpg",
+    "width": 426,
+    "height": 323
+  },
+  {
+    "page": 7,
+    "index": 6,
+    "file": "public/assets/extracted/page-07-image-06-647x885.jpg",
+    "width": 647,
+    "height": 885
+  },
+  {
+    "page": 7,
+    "index": 7,
+    "file": "public/assets/extracted/page-07-image-07-1137x683.jpg",
+    "width": 1137,
+    "height": 683
+  },
+  {
+    "page": 7,
+    "index": 8,
+    "file": "public/assets/extracted/page-07-image-08-1510x980.jpg",
+    "width": 1510,
+    "height": 980
+  },
+  {
+    "page": 7,
+    "index": 9,
+    "file": "public/assets/extracted/page-07-image-09-1076x795.jpg",
+    "width": 1076,
+    "height": 795
+  },
+  {
+    "page": 7,
+    "index": 10,
+    "file": "public/assets/extracted/page-07-image-10-1981x1316.jpg",
+    "width": 1981,
+    "height": 1316
+  },
+  {
+    "page": 8,
+    "index": 2,
+    "file": "public/assets/extracted/page-08-image-02-525x195.jpg",
+    "width": 525,
+    "height": 195
+  },
+  {
+    "page": 8,
+    "index": 3,
+    "file": "public/assets/extracted/page-08-image-03-277x102.jpg",
+    "width": 277,
+    "height": 102
+  },
+  {
+    "page": 8,
+    "index": 4,
+    "file": "public/assets/extracted/page-08-image-04-243x100.jpg",
+    "width": 243,
+    "height": 100
+  },
+  {
+    "page": 8,
+    "index": 5,
+    "file": "public/assets/extracted/page-08-image-05-606x101.jpg",
+    "width": 606,
+    "height": 101
+  },
+  {
+    "page": 8,
+    "index": 6,
+    "file": "public/assets/extracted/page-08-image-06-637x100.jpg",
+    "width": 637,
+    "height": 100
+  },
+  {
+    "page": 9,
+    "index": 2,
+    "file": "public/assets/extracted/page-09-image-02-2367x177.jpg",
+    "width": 2367,
+    "height": 177
+  },
+  {
+    "page": 9,
+    "index": 3,
+    "file": "public/assets/extracted/page-09-image-03-1872x2240.jpg",
+    "width": 1872,
+    "height": 2240
+  },
+  {
+    "page": 10,
+    "index": 3,
+    "file": "public/assets/extracted/page-10-image-03-524x214.jpg",
+    "width": 524,
+    "height": 214
+  },
+  {
+    "page": 10,
+    "index": 4,
+    "file": "public/assets/extracted/page-10-image-04-635x237.jpg",
+    "width": 635,
+    "height": 237
+  },
+  {
+    "page": 10,
+    "index": 5,
+    "file": "public/assets/extracted/page-10-image-05-635x237.jpg",
+    "width": 635,
+    "height": 237
+  },
+  {
+    "page": 10,
+    "index": 6,
+    "file": "public/assets/extracted/page-10-image-06-656x180.jpg",
+    "width": 656,
+    "height": 180
+  },
+  {
+    "page": 10,
+    "index": 9,
+    "file": "public/assets/extracted/page-10-image-09-973x283.jpg",
+    "width": 973,
+    "height": 283
+  },
+  {
+    "page": 10,
+    "index": 10,
+    "file": "public/assets/extracted/page-10-image-10-711x228.jpg",
+    "width": 711,
+    "height": 228
+  },
+  {
+    "page": 10,
+    "index": 23,
+    "file": "public/assets/extracted/page-10-image-23-494x186.jpg",
+    "width": 494,
+    "height": 186
+  },
+  {
+    "page": 10,
+    "index": 24,
+    "file": "public/assets/extracted/page-10-image-24-494x186.jpg",
+    "width": 494,
+    "height": 186
+  },
+  {
+    "page": 10,
+    "index": 25,
+    "file": "public/assets/extracted/page-10-image-25-467x183.jpg",
+    "width": 467,
+    "height": 183
+  },
+  {
+    "page": 10,
+    "index": 26,
+    "file": "public/assets/extracted/page-10-image-26-499x191.jpg",
+    "width": 499,
+    "height": 191
+  },
+  {
+    "page": 10,
+    "index": 27,
+    "file": "public/assets/extracted/page-10-image-27-757x220.jpg",
+    "width": 757,
+    "height": 220
+  },
+  {
+    "page": 10,
+    "index": 28,
+    "file": "public/assets/extracted/page-10-image-28-656x180.jpg",
+    "width": 656,
+    "height": 180
+  },
+  {
+    "page": 10,
+    "index": 29,
+    "file": "public/assets/extracted/page-10-image-29-494x186.jpg",
+    "width": 494,
+    "height": 186
+  },
+  {
+    "page": 10,
+    "index": 30,
+    "file": "public/assets/extracted/page-10-image-30-635x237.jpg",
+    "width": 635,
+    "height": 237
+  },
+  {
+    "page": 10,
+    "index": 31,
+    "file": "public/assets/extracted/page-10-image-31-494x186.jpg",
+    "width": 494,
+    "height": 186
+  },
+  {
+    "page": 10,
+    "index": 32,
+    "file": "public/assets/extracted/page-10-image-32-656x180.jpg",
+    "width": 656,
+    "height": 180
+  },
+  {
+    "page": 11,
+    "index": 2,
+    "file": "public/assets/extracted/page-11-image-02-1207x2283.jpg",
+    "width": 1207,
+    "height": 2283
+  },
+  {
+    "page": 11,
+    "index": 3,
+    "file": "public/assets/extracted/page-11-image-03-1080x2180.jpg",
+    "width": 1080,
+    "height": 2180
+  },
+  {
+    "page": 11,
+    "index": 4,
+    "file": "public/assets/extracted/page-11-image-04-800x1720.jpg",
+    "width": 800,
+    "height": 1720
+  },
+  {
+    "page": 11,
+    "index": 5,
+    "file": "public/assets/extracted/page-11-image-05-800x1720.jpg",
+    "width": 800,
+    "height": 1720
+  },
+  {
+    "page": 11,
+    "index": 6,
+    "file": "public/assets/extracted/page-11-image-06-871x1921.jpg",
+    "width": 871,
+    "height": 1921
+  },
+  {
+    "page": 11,
+    "index": 7,
+    "file": "public/assets/extracted/page-11-image-07-1080x2180.jpg",
+    "width": 1080,
+    "height": 2180
+  },
+  {
+    "page": 11,
+    "index": 8,
+    "file": "public/assets/extracted/page-11-image-08-1080x2322.jpg",
+    "width": 1080,
+    "height": 2322
+  },
+  {
+    "page": 11,
+    "index": 9,
+    "file": "public/assets/extracted/page-11-image-09-1080x1964.jpg",
+    "width": 1080,
+    "height": 1964
+  },
+  {
+    "page": 11,
+    "index": 10,
+    "file": "public/assets/extracted/page-11-image-10-1080x1920.jpg",
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "page": 11,
+    "index": 11,
+    "file": "public/assets/extracted/page-11-image-11-945x1711.jpg",
+    "width": 945,
+    "height": 1711
+  },
+  {
+    "page": 11,
+    "index": 12,
+    "file": "public/assets/extracted/page-11-image-12-1080x2180.jpg",
+    "width": 1080,
+    "height": 2180
+  },
+  {
+    "page": 11,
+    "index": 13,
+    "file": "public/assets/extracted/page-11-image-13-1107x2351.jpg",
+    "width": 1107,
+    "height": 2351
+  },
+  {
+    "page": 11,
+    "index": 14,
+    "file": "public/assets/extracted/page-11-image-14-800x1720.jpg",
+    "width": 800,
+    "height": 1720
+  },
+  {
+    "page": 11,
+    "index": 15,
+    "file": "public/assets/extracted/page-11-image-15-790x1438.jpg",
+    "width": 790,
+    "height": 1438
+  },
+  {
+    "page": 12,
+    "index": 2,
+    "file": "public/assets/extracted/page-12-image-02-262x144.jpg",
+    "width": 262,
+    "height": 144
+  },
+  {
+    "page": 12,
+    "index": 3,
+    "file": "public/assets/extracted/page-12-image-03-178x143.jpg",
+    "width": 178,
+    "height": 143
+  },
+  {
+    "page": 12,
+    "index": 4,
+    "file": "public/assets/extracted/page-12-image-04-693x143.jpg",
+    "width": 693,
+    "height": 143
+  },
+  {
+    "page": 13,
+    "index": 2,
+    "file": "public/assets/extracted/page-13-image-02-1702x1276.jpg",
+    "width": 1702,
+    "height": 1276
+  },
+  {
+    "page": 13,
+    "index": 3,
+    "file": "public/assets/extracted/page-13-image-03-1290x135.jpg",
+    "width": 1290,
+    "height": 135
+  },
+  {
+    "page": 13,
+    "index": 4,
+    "file": "public/assets/extracted/page-13-image-04-516x135.jpg",
+    "width": 516,
+    "height": 135
+  },
+  {
+    "page": 13,
+    "index": 5,
+    "file": "public/assets/extracted/page-13-image-05-1702x1276.jpg",
+    "width": 1702,
+    "height": 1276
+  },
+  {
+    "page": 13,
+    "index": 6,
+    "file": "public/assets/extracted/page-13-image-06-1702x1276.jpg",
+    "width": 1702,
+    "height": 1276
+  },
+  {
+    "page": 13,
+    "index": 7,
+    "file": "public/assets/extracted/page-13-image-07-1280x960.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "page": 13,
+    "index": 8,
+    "file": "public/assets/extracted/page-13-image-08-1280x960.jpg",
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "page": 13,
+    "index": 9,
+    "file": "public/assets/extracted/page-13-image-09-1635x1226.jpg",
+    "width": 1635,
+    "height": 1226
+  },
+  {
+    "page": 13,
+    "index": 10,
+    "file": "public/assets/extracted/page-13-image-10-1401x1050.jpg",
+    "width": 1401,
+    "height": 1050
+  },
+  {
+    "page": 13,
+    "index": 11,
+    "file": "public/assets/extracted/page-13-image-11-1613x1209.jpg",
+    "width": 1613,
+    "height": 1209
+  },
+  {
+    "page": 13,
+    "index": 12,
+    "file": "public/assets/extracted/page-13-image-12-1702x1276.jpg",
+    "width": 1702,
+    "height": 1276
+  },
+  {
+    "page": 14,
+    "index": 2,
+    "file": "public/assets/extracted/page-14-image-02-3076x2052.jpg",
+    "width": 3076,
+    "height": 2052
+  },
+  {
+    "page": 14,
+    "index": 3,
+    "file": "public/assets/extracted/page-14-image-03-2929x1648.jpg",
+    "width": 2929,
+    "height": 1648
+  },
+  {
+    "page": 14,
+    "index": 4,
+    "file": "public/assets/extracted/page-14-image-04-1890x1533.jpg",
+    "width": 1890,
+    "height": 1533
+  },
+  {
+    "page": 14,
+    "index": 5,
+    "file": "public/assets/extracted/page-14-image-05-369x190.jpg",
+    "width": 369,
+    "height": 190
+  },
+  {
+    "page": 14,
+    "index": 7,
+    "file": "public/assets/extracted/page-14-image-07-246x187.jpg",
+    "width": 246,
+    "height": 187
+  },
+  {
+    "page": 14,
+    "index": 10,
+    "file": "public/assets/extracted/page-14-image-10-247x189.jpg",
+    "width": 247,
+    "height": 189
+  },
+  {
+    "page": 14,
+    "index": 11,
+    "file": "public/assets/extracted/page-14-image-11-1104x189.jpg",
+    "width": 1104,
+    "height": 189
+  },
+  {
+    "page": 14,
+    "index": 12,
+    "file": "public/assets/extracted/page-14-image-12-5377x1280.jpg",
+    "width": 5377,
+    "height": 1280
+  },
+  {
+    "page": 15,
+    "index": 2,
+    "file": "public/assets/extracted/page-15-image-02-2025x1139.jpg",
+    "width": 2025,
+    "height": 1139
+  },
+  {
+    "page": 15,
+    "index": 3,
+    "file": "public/assets/extracted/page-15-image-03-2016x1134.jpg",
+    "width": 2016,
+    "height": 1134
+  },
+  {
+    "page": 15,
+    "index": 4,
+    "file": "public/assets/extracted/page-15-image-04-1708x902.jpg",
+    "width": 1708,
+    "height": 902
+  },
+  {
+    "page": 15,
+    "index": 5,
+    "file": "public/assets/extracted/page-15-image-05-2807x1579.jpg",
+    "width": 2807,
+    "height": 1579
+  },
+  {
+    "page": 15,
+    "index": 6,
+    "file": "public/assets/extracted/page-15-image-06-2800x1575.jpg",
+    "width": 2800,
+    "height": 1575
+  },
+  {
+    "page": 15,
+    "index": 7,
+    "file": "public/assets/extracted/page-15-image-07-2800x1575.jpg",
+    "width": 2800,
+    "height": 1575
+  },
+  {
+    "page": 15,
+    "index": 8,
+    "file": "public/assets/extracted/page-15-image-08-960x1125.jpg",
+    "width": 960,
+    "height": 1125
+  },
+  {
+    "page": 15,
+    "index": 9,
+    "file": "public/assets/extracted/page-15-image-09-1093x199.jpg",
+    "width": 1093,
+    "height": 199
+  },
+  {
+    "page": 15,
+    "index": 10,
+    "file": "public/assets/extracted/page-15-image-10-1280x1707.jpg",
+    "width": 1280,
+    "height": 1707
+  },
+  {
+    "page": 15,
+    "index": 11,
+    "file": "public/assets/extracted/page-15-image-11-1280x1280.jpg",
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "page": 15,
+    "index": 12,
+    "file": "public/assets/extracted/page-15-image-12-1727x1204.jpg",
+    "width": 1727,
+    "height": 1204
+  },
+  {
+    "page": 15,
+    "index": 13,
+    "file": "public/assets/extracted/page-15-image-13-1651x929.jpg",
+    "width": 1651,
+    "height": 929
+  },
+  {
+    "page": 15,
+    "index": 14,
+    "file": "public/assets/extracted/page-15-image-14-1670x940.jpg",
+    "width": 1670,
+    "height": 940
+  },
+  {
+    "page": 15,
+    "index": 15,
+    "file": "public/assets/extracted/page-15-image-15-1604x902.jpg",
+    "width": 1604,
+    "height": 902
+  },
+  {
+    "page": 15,
+    "index": 16,
+    "file": "public/assets/extracted/page-15-image-16-1605x903.jpg",
+    "width": 1605,
+    "height": 903
+  },
+  {
+    "page": 15,
+    "index": 17,
+    "file": "public/assets/extracted/page-15-image-17-1500x1125.jpg",
+    "width": 1500,
+    "height": 1125
+  },
+  {
+    "page": 16,
+    "index": 2,
+    "file": "public/assets/extracted/page-16-image-02-1669x1125.jpg",
+    "width": 1669,
+    "height": 1125
+  },
+  {
+    "page": 16,
+    "index": 3,
+    "file": "public/assets/extracted/page-16-image-03-1639x1254.jpg",
+    "width": 1639,
+    "height": 1254
+  },
+  {
+    "page": 16,
+    "index": 4,
+    "file": "public/assets/extracted/page-16-image-04-1689x1125.jpg",
+    "width": 1689,
+    "height": 1125
+  },
+  {
+    "page": 16,
+    "index": 5,
+    "file": "public/assets/extracted/page-16-image-05-219x1125.jpg",
+    "width": 219,
+    "height": 1125
+  },
+  {
+    "page": 16,
+    "index": 6,
+    "file": "public/assets/extracted/page-16-image-06-1924x1280.jpg",
+    "width": 1924,
+    "height": 1280
+  },
+  {
+    "page": 16,
+    "index": 7,
+    "file": "public/assets/extracted/page-16-image-07-1920x1280.jpg",
+    "width": 1920,
+    "height": 1280
+  },
+  {
+    "page": 16,
+    "index": 8,
+    "file": "public/assets/extracted/page-16-image-08-1920x1280.jpg",
+    "width": 1920,
+    "height": 1280
+  },
+  {
+    "page": 16,
+    "index": 9,
+    "file": "public/assets/extracted/page-16-image-09-1600x1065.jpg",
+    "width": 1600,
+    "height": 1065
+  },
+  {
+    "page": 16,
+    "index": 10,
+    "file": "public/assets/extracted/page-16-image-10-2527x1514.jpg",
+    "width": 2527,
+    "height": 1514
+  },
+  {
+    "page": 16,
+    "index": 11,
+    "file": "public/assets/extracted/page-16-image-11-1280x969.jpg",
+    "width": 1280,
+    "height": 969
+  },
+  {
+    "page": 17,
+    "index": 3,
+    "file": "public/assets/extracted/page-17-image-03-1620x1181.jpg",
+    "width": 1620,
+    "height": 1181
+  },
+  {
+    "page": 17,
+    "index": 4,
+    "file": "public/assets/extracted/page-17-image-04-1440x1080.jpg",
+    "width": 1440,
+    "height": 1080
+  },
+  {
+    "page": 17,
+    "index": 5,
+    "file": "public/assets/extracted/page-17-image-05-1628x1221.jpg",
+    "width": 1628,
+    "height": 1221
+  },
+  {
+    "page": 17,
+    "index": 6,
+    "file": "public/assets/extracted/page-17-image-06-1569x1280.jpg",
+    "width": 1569,
+    "height": 1280
+  },
+  {
+    "page": 17,
+    "index": 7,
+    "file": "public/assets/extracted/page-17-image-07-1528x1147.jpg",
+    "width": 1528,
+    "height": 1147
+  },
+  {
+    "page": 17,
+    "index": 8,
+    "file": "public/assets/extracted/page-17-image-08-1562x1173.jpg",
+    "width": 1562,
+    "height": 1173
+  },
+  {
+    "page": 17,
+    "index": 9,
+    "file": "public/assets/extracted/page-17-image-09-1440x1054.jpg",
+    "width": 1440,
+    "height": 1054
+  },
+  {
+    "page": 17,
+    "index": 10,
+    "file": "public/assets/extracted/page-17-image-10-1441x1080.jpg",
+    "width": 1441,
+    "height": 1080
+  },
+  {
+    "page": 17,
+    "index": 11,
+    "file": "public/assets/extracted/page-17-image-11-1654x1241.jpg",
+    "width": 1654,
+    "height": 1241
+  },
+  {
+    "page": 17,
+    "index": 12,
+    "file": "public/assets/extracted/page-17-image-12-1500x1125.jpg",
+    "width": 1500,
+    "height": 1125
+  },
+  {
+    "page": 17,
+    "index": 13,
+    "file": "public/assets/extracted/page-17-image-13-1734x1156.jpg",
+    "width": 1734,
+    "height": 1156
+  },
+  {
+    "page": 17,
+    "index": 14,
+    "file": "public/assets/extracted/page-17-image-14-1655x1241.jpg",
+    "width": 1655,
+    "height": 1241
+  },
+  {
+    "page": 18,
+    "index": 2,
+    "file": "public/assets/extracted/page-18-image-02-3438x2292.jpg",
+    "width": 3438,
+    "height": 2292
+  },
+  {
+    "page": 18,
+    "index": 3,
+    "file": "public/assets/extracted/page-18-image-03-1920x954.jpg",
+    "width": 1920,
+    "height": 954
+  },
+  {
+    "page": 18,
+    "index": 4,
+    "file": "public/assets/extracted/page-18-image-04-598x398.jpg",
+    "width": 598,
+    "height": 398
+  },
+  {
+    "page": 18,
+    "index": 5,
+    "file": "public/assets/extracted/page-18-image-05-597x563.jpg",
+    "width": 597,
+    "height": 563
+  },
+  {
+    "page": 18,
+    "index": 6,
+    "file": "public/assets/extracted/page-18-image-06-956x708.jpg",
+    "width": 956,
+    "height": 708
+  },
+  {
+    "page": 18,
+    "index": 7,
+    "file": "public/assets/extracted/page-18-image-07-574x389.jpg",
+    "width": 574,
+    "height": 389
+  },
+  {
+    "page": 18,
+    "index": 8,
+    "file": "public/assets/extracted/page-18-image-08-1644x687.jpg",
+    "width": 1644,
+    "height": 687
+  },
+  {
+    "page": 18,
+    "index": 9,
+    "file": "public/assets/extracted/page-18-image-09-1570x1178.jpg",
+    "width": 1570,
+    "height": 1178
+  },
+  {
+    "page": 18,
+    "index": 10,
+    "file": "public/assets/extracted/page-18-image-10-553x415.jpg",
+    "width": 553,
+    "height": 415
+  },
+  {
+    "page": 18,
+    "index": 11,
+    "file": "public/assets/extracted/page-18-image-11-1285x964.jpg",
+    "width": 1285,
+    "height": 964
+  },
+  {
+    "page": 18,
+    "index": 12,
+    "file": "public/assets/extracted/page-18-image-12-553x415.jpg",
+    "width": 553,
+    "height": 415
+  },
+  {
+    "page": 18,
+    "index": 13,
+    "file": "public/assets/extracted/page-18-image-13-882x397.jpg",
+    "width": 882,
+    "height": 397
+  },
+  {
+    "page": 18,
+    "index": 14,
+    "file": "public/assets/extracted/page-18-image-14-470x263.jpg",
+    "width": 470,
+    "height": 263
+  },
+  {
+    "page": 20,
+    "index": 1,
+    "file": "public/assets/extracted/page-20-image-01-594x139.jpg",
+    "width": 594,
+    "height": 139
+  },
+  {
+    "page": 20,
+    "index": 3,
+    "file": "public/assets/extracted/page-20-image-03-344x140.jpg",
+    "width": 344,
+    "height": 140
+  },
+  {
+    "page": 20,
+    "index": 4,
+    "file": "public/assets/extracted/page-20-image-04-1201x140.jpg",
+    "width": 1201,
+    "height": 140
+  },
+  {
+    "page": 20,
+    "index": 5,
+    "file": "public/assets/extracted/page-20-image-05-432x433.jpg",
+    "width": 432,
+    "height": 433
+  },
+  {
+    "page": 20,
+    "index": 6,
+    "file": "public/assets/extracted/page-20-image-06-789x1505.jpg",
+    "width": 789,
+    "height": 1505
+  },
+  {
+    "page": 20,
+    "index": 7,
+    "file": "public/assets/extracted/page-20-image-07-475x309.jpg",
+    "width": 475,
+    "height": 309
+  },
+  {
+    "page": 20,
+    "index": 8,
+    "file": "public/assets/extracted/page-20-image-08-721x1369.jpg",
+    "width": 721,
+    "height": 1369
+  },
+  {
+    "page": 21,
+    "index": 1,
+    "file": "public/assets/extracted/page-21-image-01-766x140.jpg",
+    "width": 766,
+    "height": 140
+  },
+  {
+    "page": 21,
+    "index": 3,
+    "file": "public/assets/extracted/page-21-image-03-516x143.jpg",
+    "width": 516,
+    "height": 143
+  },
+  {
+    "page": 21,
+    "index": 4,
+    "file": "public/assets/extracted/page-21-image-04-485x516.jpg",
+    "width": 485,
+    "height": 516
+  },
+  {
+    "page": 21,
+    "index": 5,
+    "file": "public/assets/extracted/page-21-image-05-1420x2709.jpg",
+    "width": 1420,
+    "height": 2709
+  },
+  {
+    "page": 21,
+    "index": 6,
+    "file": "public/assets/extracted/page-21-image-06-475x309.jpg",
+    "width": 475,
+    "height": 309
+  },
+  {
+    "page": 22,
+    "index": 2,
+    "file": "public/assets/extracted/page-22-image-02-680x140.jpg",
+    "width": 680,
+    "height": 140
+  },
+  {
+    "page": 22,
+    "index": 4,
+    "file": "public/assets/extracted/page-22-image-04-515x140.jpg",
+    "width": 515,
+    "height": 140
+  },
+  {
+    "page": 22,
+    "index": 6,
+    "file": "public/assets/extracted/page-22-image-06-341x142.jpg",
+    "width": 341,
+    "height": 142
+  },
+  {
+    "page": 22,
+    "index": 7,
+    "file": "public/assets/extracted/page-22-image-07-1421x2710.jpg",
+    "width": 1421,
+    "height": 2710
+  },
+  {
+    "page": 22,
+    "index": 8,
+    "file": "public/assets/extracted/page-22-image-08-721x1369.jpg",
+    "width": 721,
+    "height": 1369
+  },
+  {
+    "page": 22,
+    "index": 9,
+    "file": "public/assets/extracted/page-22-image-09-995x1006.jpg",
+    "width": 995,
+    "height": 1006
+  },
+  {
+    "page": 23,
+    "index": 2,
+    "file": "public/assets/extracted/page-23-image-02-594x139.jpg",
+    "width": 594,
+    "height": 139
+  },
+  {
+    "page": 23,
+    "index": 4,
+    "file": "public/assets/extracted/page-23-image-04-337x138.jpg",
+    "width": 337,
+    "height": 138
+  },
+  {
+    "page": 23,
+    "index": 6,
+    "file": "public/assets/extracted/page-23-image-06-430x140.jpg",
+    "width": 430,
+    "height": 140
+  },
+  {
+    "page": 23,
+    "index": 7,
+    "file": "public/assets/extracted/page-23-image-07-679x661.jpg",
+    "width": 679,
+    "height": 661
+  },
+  {
+    "page": 23,
+    "index": 8,
+    "file": "public/assets/extracted/page-23-image-08-379x724.jpg",
+    "width": 379,
+    "height": 724
+  },
+  {
+    "page": 24,
+    "index": 3,
+    "file": "public/assets/extracted/page-24-image-03-594x139.jpg",
+    "width": 594,
+    "height": 139
+  },
+  {
+    "page": 24,
+    "index": 4,
+    "file": "public/assets/extracted/page-24-image-04-771x139.jpg",
+    "width": 771,
+    "height": 139
+  },
+  {
+    "page": 24,
+    "index": 5,
+    "file": "public/assets/extracted/page-24-image-05-430x402.jpg",
+    "width": 430,
+    "height": 402
+  },
+  {
+    "page": 24,
+    "index": 6,
+    "file": "public/assets/extracted/page-24-image-06-797x1523.jpg",
+    "width": 797,
+    "height": 1523
+  },
+  {
+    "page": 24,
+    "index": 7,
+    "file": "public/assets/extracted/page-24-image-07-721x1369.jpg",
+    "width": 721,
+    "height": 1369
+  },
+  {
+    "page": 25,
+    "index": 2,
+    "file": "public/assets/extracted/page-25-image-02-1418x1890.jpg",
+    "width": 1418,
+    "height": 1890
+  },
+  {
+    "page": 25,
+    "index": 3,
+    "file": "public/assets/extracted/page-25-image-03-594x139.jpg",
+    "width": 594,
+    "height": 139
+  },
+  {
+    "page": 25,
+    "index": 4,
+    "file": "public/assets/extracted/page-25-image-04-946x139.jpg",
+    "width": 946,
+    "height": 139
+  },
+  {
+    "page": 25,
+    "index": 5,
+    "file": "public/assets/extracted/page-25-image-05-1279x1810.jpg",
+    "width": 1279,
+    "height": 1810
+  },
+  {
+    "page": 25,
+    "index": 6,
+    "file": "public/assets/extracted/page-25-image-06-537x559.jpg",
+    "width": 537,
+    "height": 559
+  },
+  {
+    "page": 26,
+    "index": 1,
+    "file": "public/assets/extracted/page-26-image-01-2933x1649.jpg",
+    "width": 2933,
+    "height": 1649
+  },
+  {
+    "page": 26,
+    "index": 2,
+    "file": "public/assets/extracted/page-26-image-02-1673x1497.jpg",
+    "width": 1673,
+    "height": 1497
+  },
+  {
+    "page": 26,
+    "index": 3,
+    "file": "public/assets/extracted/page-26-image-03-1890x1890.jpg",
+    "width": 1890,
+    "height": 1890
+  }
+]

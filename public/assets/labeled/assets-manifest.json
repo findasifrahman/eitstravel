@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "brand_mark_from_pdf_01",
+    "category": "brand_mark_from_pdf",
+    "label": "Brand mark extracted from PDF",
+    "src": "/assets/labeled/brand_mark_from_pdf_01.jpg",
+    "original": "/assets/extracted/page-01-image-01-800x800.jpg",
+    "page": 1,
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": "brochure_asset_01",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_01.jpg",
+    "original": "/assets/extracted/page-01-image-03-1280x1185.jpg",
+    "page": 1,
+    "width": 1280,
+    "height": 1185
+  },
+  {
+    "id": "brochure_asset_02",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_02.jpg",
+    "original": "/assets/extracted/page-01-image-04-1180x1100.jpg",
+    "page": 1,
+    "width": 1180,
+    "height": 1100
+  },
+  {
+    "id": "brochure_asset_03",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_03.jpg",
+    "original": "/assets/extracted/page-02-image-01-1890x1063.jpg",
+    "page": 2,
+    "width": 1890,
+    "height": 1063
+  },
+  {
+    "id": "brochure_asset_04",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_04.jpg",
+    "original": "/assets/extracted/page-02-image-02-1781x131.jpg",
+    "page": 2,
+    "width": 1781,
+    "height": 131
+  },
+  {
+    "id": "chairman_portrait_zhang_jing_01",
+    "category": "chairman_portrait_zhang_jing",
+    "label": "Chairman Zhang Jing portrait",
+    "src": "/assets/labeled/chairman_portrait_zhang_jing_01.jpg",
+    "original": "/assets/extracted/page-02-image-03-1071x1745.jpg",
+    "page": 2,
+    "width": 1071,
+    "height": 1745
+  },
+  {
+    "id": "brochure_asset_05",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_05.jpg",
+    "original": "/assets/extracted/page-02-image-13-553x101.jpg",
+    "page": 2,
+    "width": 553,
+    "height": 101
+  },
+  {
+    "id": "brochure_asset_06",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_06.jpg",
+    "original": "/assets/extracted/page-02-image-14-248x102.jpg",
+    "page": 2,
+    "width": 248,
+    "height": 102
+  },
+  {
+    "id": "brochure_asset_07",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_07.jpg",
+    "original": "/assets/extracted/page-03-image-02-842x1230.jpg",
+    "page": 3,
+    "width": 842,
+    "height": 1230
+  },
+  {
+    "id": "brochure_asset_08",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_08.jpg",
+    "original": "/assets/extracted/page-03-image-03-462x231.jpg",
+    "page": 3,
+    "width": 462,
+    "height": 231
+  },
+  {
+    "id": "brochure_asset_09",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_09.jpg",
+    "original": "/assets/extracted/page-04-image-02-534x215.jpg",
+    "page": 4,
+    "width": 534,
+    "height": 215
+  },
+  {
+    "id": "brochure_asset_10",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_10.jpg",
+    "original": "/assets/extracted/page-04-image-03-346x137.jpg",
+    "page": 4,
+    "width": 346,
+    "height": 137
+  },
+  {
+    "id": "license_and_awards_01",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_01.jpg",
+    "original": "/assets/extracted/page-04-image-04-1353x852.jpg",
+    "page": 4,
+    "width": 1353,
+    "height": 852
+  },
+  {
+    "id": "license_and_awards_02",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_02.jpg",
+    "original": "/assets/extracted/page-04-image-05-1592x1125.jpg",
+    "page": 4,
+    "width": 1592,
+    "height": 1125
+  },
+  {
+    "id": "license_and_awards_03",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_03.jpg",
+    "original": "/assets/extracted/page-04-image-06-1598x1125.jpg",
+    "page": 4,
+    "width": 1598,
+    "height": 1125
+  },
+  {
+    "id": "brochure_asset_11",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_11.jpg",
+    "original": "/assets/extracted/page-04-image-07-472x453.jpg",
+    "page": 4,
+    "width": 472,
+    "height": 453
+  },
+  {
+    "id": "brochure_asset_12",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_12.jpg",
+    "original": "/assets/extracted/page-05-image-01-1238x741.jpg",
+    "page": 5,
+    "width": 1238,
+    "height": 741
+  },
+  {
+    "id": "brochure_asset_13",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_13.jpg",
+    "original": "/assets/extracted/page-05-image-02-346x134.jpg",
+    "page": 5,
+    "width": 346,
+    "height": 134
+  },
+  {
+    "id": "brochure_asset_14",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_14.jpg",
+    "original": "/assets/extracted/page-06-image-01-538x211.jpg",
+    "page": 6,
+    "width": 538,
+    "height": 211
+  },
+  {
+    "id": "license_and_awards_04",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_04.jpg",
+    "original": "/assets/extracted/page-07-image-02-1429x953.jpg",
+    "page": 7,
+    "width": 1429,
+    "height": 953
+  },
+  {
+    "id": "brochure_asset_15",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_15.jpg",
+    "original": "/assets/extracted/page-07-image-03-654x525.jpg",
+    "page": 7,
+    "width": 654,
+    "height": 525
+  },
+  {
+    "id": "license_and_awards_05",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_05.jpg",
+    "original": "/assets/extracted/page-07-image-04-827x550.jpg",
+    "page": 7,
+    "width": 827,
+    "height": 550
+  },
+  {
+    "id": "brochure_asset_16",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_16.jpg",
+    "original": "/assets/extracted/page-07-image-05-426x323.jpg",
+    "page": 7,
+    "width": 426,
+    "height": 323
+  },
+  {
+    "id": "brochure_asset_17",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_17.jpg",
+    "original": "/assets/extracted/page-07-image-06-647x885.jpg",
+    "page": 7,
+    "width": 647,
+    "height": 885
+  },
+  {
+    "id": "license_and_awards_06",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_06.jpg",
+    "original": "/assets/extracted/page-07-image-07-1137x683.jpg",
+    "page": 7,
+    "width": 1137,
+    "height": 683
+  },
+  {
+    "id": "license_and_awards_07",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_07.jpg",
+    "original": "/assets/extracted/page-07-image-08-1510x980.jpg",
+    "page": 7,
+    "width": 1510,
+    "height": 980
+  },
+  {
+    "id": "license_and_awards_08",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_08.jpg",
+    "original": "/assets/extracted/page-07-image-09-1076x795.jpg",
+    "page": 7,
+    "width": 1076,
+    "height": 795
+  },
+  {
+    "id": "license_and_awards_09",
+    "category": "license_and_awards",
+    "label": "License and awards credential",
+    "src": "/assets/labeled/license_and_awards_09.jpg",
+    "original": "/assets/extracted/page-07-image-10-1981x1316.jpg",
+    "page": 7,
+    "width": 1981,
+    "height": 1316
+  },
+  {
+    "id": "brochure_asset_18",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_18.jpg",
+    "original": "/assets/extracted/page-08-image-02-525x195.jpg",
+    "page": 8,
+    "width": 525,
+    "height": 195
+  },
+  {
+    "id": "brochure_asset_19",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_19.jpg",
+    "original": "/assets/extracted/page-08-image-03-277x102.jpg",
+    "page": 8,
+    "width": 277,
+    "height": 102
+  },
+  {
+    "id": "brochure_asset_20",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_20.jpg",
+    "original": "/assets/extracted/page-08-image-04-243x100.jpg",
+    "page": 8,
+    "width": 243,
+    "height": 100
+  },
+  {
+    "id": "brochure_asset_21",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_21.jpg",
+    "original": "/assets/extracted/page-08-image-05-606x101.jpg",
+    "page": 8,
+    "width": 606,
+    "height": 101
+  },
+  {
+    "id": "brochure_asset_22",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_22.jpg",
+    "original": "/assets/extracted/page-08-image-06-637x100.jpg",
+    "page": 8,
+    "width": 637,
+    "height": 100
+  },
+  {
+    "id": "team_integrity_meeting_01",
+    "category": "team_integrity_meeting",
+    "label": "Team integrity meeting",
+    "src": "/assets/labeled/team_integrity_meeting_01.jpg",
+    "original": "/assets/extracted/page-09-image-02-2367x177.jpg",
+    "page": 9,
+    "width": 2367,
+    "height": 177
+  },
+  {
+    "id": "team_integrity_meeting_02",
+    "category": "team_integrity_meeting",
+    "label": "Team integrity meeting",
+    "src": "/assets/labeled/team_integrity_meeting_02.jpg",
+    "original": "/assets/extracted/page-09-image-03-1872x2240.jpg",
+    "page": 9,
+    "width": 1872,
+    "height": 2240
+  },
+  {
+    "id": "service_icon_or_business_scope_01",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_01.jpg",
+    "original": "/assets/extracted/page-10-image-03-524x214.jpg",
+    "page": 10,
+    "width": 524,
+    "height": 214
+  },
+  {
+    "id": "service_icon_or_business_scope_02",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_02.jpg",
+    "original": "/assets/extracted/page-10-image-04-635x237.jpg",
+    "page": 10,
+    "width": 635,
+    "height": 237
+  },
+  {
+    "id": "service_icon_or_business_scope_03",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_03.jpg",
+    "original": "/assets/extracted/page-10-image-05-635x237.jpg",
+    "page": 10,
+    "width": 635,
+    "height": 237
+  },
+  {
+    "id": "service_icon_or_business_scope_04",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_04.jpg",
+    "original": "/assets/extracted/page-10-image-06-656x180.jpg",
+    "page": 10,
+    "width": 656,
+    "height": 180
+  },
+  {
+    "id": "service_icon_or_business_scope_05",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_05.jpg",
+    "original": "/assets/extracted/page-10-image-09-973x283.jpg",
+    "page": 10,
+    "width": 973,
+    "height": 283
+  },
+  {
+    "id": "service_icon_or_business_scope_06",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_06.jpg",
+    "original": "/assets/extracted/page-10-image-10-711x228.jpg",
+    "page": 10,
+    "width": 711,
+    "height": 228
+  },
+  {
+    "id": "service_icon_or_business_scope_07",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_07.jpg",
+    "original": "/assets/extracted/page-10-image-23-494x186.jpg",
+    "page": 10,
+    "width": 494,
+    "height": 186
+  },
+  {
+    "id": "service_icon_or_business_scope_08",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_08.jpg",
+    "original": "/assets/extracted/page-10-image-24-494x186.jpg",
+    "page": 10,
+    "width": 494,
+    "height": 186
+  },
+  {
+    "id": "service_icon_or_business_scope_09",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_09.jpg",
+    "original": "/assets/extracted/page-10-image-25-467x183.jpg",
+    "page": 10,
+    "width": 467,
+    "height": 183
+  },
+  {
+    "id": "service_icon_or_business_scope_10",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_10.jpg",
+    "original": "/assets/extracted/page-10-image-26-499x191.jpg",
+    "page": 10,
+    "width": 499,
+    "height": 191
+  },
+  {
+    "id": "service_icon_or_business_scope_11",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_11.jpg",
+    "original": "/assets/extracted/page-10-image-27-757x220.jpg",
+    "page": 10,
+    "width": 757,
+    "height": 220
+  },
+  {
+    "id": "service_icon_or_business_scope_12",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_12.jpg",
+    "original": "/assets/extracted/page-10-image-28-656x180.jpg",
+    "page": 10,
+    "width": 656,
+    "height": 180
+  },
+  {
+    "id": "service_icon_or_business_scope_13",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_13.jpg",
+    "original": "/assets/extracted/page-10-image-29-494x186.jpg",
+    "page": 10,
+    "width": 494,
+    "height": 186
+  },
+  {
+    "id": "service_icon_or_business_scope_14",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_14.jpg",
+    "original": "/assets/extracted/page-10-image-30-635x237.jpg",
+    "page": 10,
+    "width": 635,
+    "height": 237
+  },
+  {
+    "id": "service_icon_or_business_scope_15",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_15.jpg",
+    "original": "/assets/extracted/page-10-image-31-494x186.jpg",
+    "page": 10,
+    "width": 494,
+    "height": 186
+  },
+  {
+    "id": "service_icon_or_business_scope_16",
+    "category": "service_icon_or_business_scope",
+    "label": "Travel service business scope visual",
+    "src": "/assets/labeled/service_icon_or_business_scope_16.jpg",
+    "original": "/assets/extracted/page-10-image-32-656x180.jpg",
+    "page": 10,
+    "width": 656,
+    "height": 180
+  },
+  {
+    "id": "tour_product_poster_01",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_01.jpg",
+    "original": "/assets/extracted/page-11-image-02-1207x2283.jpg",
+    "page": 11,
+    "width": 1207,
+    "height": 2283
+  },
+  {
+    "id": "tour_product_poster_02",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_02.jpg",
+    "original": "/assets/extracted/page-11-image-03-1080x2180.jpg",
+    "page": 11,
+    "width": 1080,
+    "height": 2180
+  },
+  {
+    "id": "tour_product_poster_03",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_03.jpg",
+    "original": "/assets/extracted/page-11-image-04-800x1720.jpg",
+    "page": 11,
+    "width": 800,
+    "height": 1720
+  },
+  {
+    "id": "tour_product_poster_04",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_04.jpg",
+    "original": "/assets/extracted/page-11-image-05-800x1720.jpg",
+    "page": 11,
+    "width": 800,
+    "height": 1720
+  },
+  {
+    "id": "tour_product_poster_05",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_05.jpg",
+    "original": "/assets/extracted/page-11-image-06-871x1921.jpg",
+    "page": 11,
+    "width": 871,
+    "height": 1921
+  },
+  {
+    "id": "tour_product_poster_06",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_06.jpg",
+    "original": "/assets/extracted/page-11-image-07-1080x2180.jpg",
+    "page": 11,
+    "width": 1080,
+    "height": 2180
+  },
+  {
+    "id": "tour_product_poster_07",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_07.jpg",
+    "original": "/assets/extracted/page-11-image-08-1080x2322.jpg",
+    "page": 11,
+    "width": 1080,
+    "height": 2322
+  },
+  {
+    "id": "tour_product_poster_08",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_08.jpg",
+    "original": "/assets/extracted/page-11-image-09-1080x1964.jpg",
+    "page": 11,
+    "width": 1080,
+    "height": 1964
+  },
+  {
+    "id": "tour_product_poster_09",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_09.jpg",
+    "original": "/assets/extracted/page-11-image-10-1080x1920.jpg",
+    "page": 11,
+    "width": 1080,
+    "height": 1920
+  },
+  {
+    "id": "tour_product_poster_10",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_10.jpg",
+    "original": "/assets/extracted/page-11-image-11-945x1711.jpg",
+    "page": 11,
+    "width": 945,
+    "height": 1711
+  },
+  {
+    "id": "tour_product_poster_11",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_11.jpg",
+    "original": "/assets/extracted/page-11-image-12-1080x2180.jpg",
+    "page": 11,
+    "width": 1080,
+    "height": 2180
+  },
+  {
+    "id": "tour_product_poster_12",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_12.jpg",
+    "original": "/assets/extracted/page-11-image-13-1107x2351.jpg",
+    "page": 11,
+    "width": 1107,
+    "height": 2351
+  },
+  {
+    "id": "tour_product_poster_13",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_13.jpg",
+    "original": "/assets/extracted/page-11-image-14-800x1720.jpg",
+    "page": 11,
+    "width": 800,
+    "height": 1720
+  },
+  {
+    "id": "tour_product_poster_14",
+    "category": "tour_product_poster",
+    "label": "Tour product poster",
+    "src": "/assets/labeled/tour_product_poster_14.jpg",
+    "original": "/assets/extracted/page-11-image-15-790x1438.jpg",
+    "page": 11,
+    "width": 790,
+    "height": 1438
+  },
+  {
+    "id": "brochure_asset_23",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_23.jpg",
+    "original": "/assets/extracted/page-12-image-02-262x144.jpg",
+    "page": 12,
+    "width": 262,
+    "height": 144
+  },
+  {
+    "id": "brochure_asset_24",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_24.jpg",
+    "original": "/assets/extracted/page-12-image-03-178x143.jpg",
+    "page": 12,
+    "width": 178,
+    "height": 143
+  },
+  {
+    "id": "brochure_asset_25",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_25.jpg",
+    "original": "/assets/extracted/page-12-image-04-693x143.jpg",
+    "page": 12,
+    "width": 693,
+    "height": 143
+  },
+  {
+    "id": "office_and_service_center_01",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_01.jpg",
+    "original": "/assets/extracted/page-13-image-02-1702x1276.jpg",
+    "page": 13,
+    "width": 1702,
+    "height": 1276
+  },
+  {
+    "id": "office_and_service_center_02",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_02.jpg",
+    "original": "/assets/extracted/page-13-image-03-1290x135.jpg",
+    "page": 13,
+    "width": 1290,
+    "height": 135
+  },
+  {
+    "id": "office_and_service_center_03",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_03.jpg",
+    "original": "/assets/extracted/page-13-image-04-516x135.jpg",
+    "page": 13,
+    "width": 516,
+    "height": 135
+  },
+  {
+    "id": "office_and_service_center_04",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_04.jpg",
+    "original": "/assets/extracted/page-13-image-05-1702x1276.jpg",
+    "page": 13,
+    "width": 1702,
+    "height": 1276
+  },
+  {
+    "id": "office_and_service_center_05",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_05.jpg",
+    "original": "/assets/extracted/page-13-image-06-1702x1276.jpg",
+    "page": 13,
+    "width": 1702,
+    "height": 1276
+  },
+  {
+    "id": "office_and_service_center_06",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_06.jpg",
+    "original": "/assets/extracted/page-13-image-07-1280x960.jpg",
+    "page": 13,
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "office_and_service_center_07",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_07.jpg",
+    "original": "/assets/extracted/page-13-image-08-1280x960.jpg",
+    "page": 13,
+    "width": 1280,
+    "height": 960
+  },
+  {
+    "id": "office_and_service_center_08",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_08.jpg",
+    "original": "/assets/extracted/page-13-image-09-1635x1226.jpg",
+    "page": 13,
+    "width": 1635,
+    "height": 1226
+  },
+  {
+    "id": "office_and_service_center_09",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_09.jpg",
+    "original": "/assets/extracted/page-13-image-10-1401x1050.jpg",
+    "page": 13,
+    "width": 1401,
+    "height": 1050
+  },
+  {
+    "id": "office_and_service_center_10",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_10.jpg",
+    "original": "/assets/extracted/page-13-image-11-1613x1209.jpg",
+    "page": 13,
+    "width": 1613,
+    "height": 1209
+  },
+  {
+    "id": "office_and_service_center_11",
+    "category": "office_and_service_center",
+    "label": "Office and service center photo",
+    "src": "/assets/labeled/office_and_service_center_11.jpg",
+    "original": "/assets/extracted/page-13-image-12-1702x1276.jpg",
+    "page": 13,
+    "width": 1702,
+    "height": 1276
+  },
+  {
+    "id": "brand_event_and_media_01",
+    "category": "brand_event_and_media",
+    "label": "Brand event and media coverage",
+    "src": "/assets/labeled/brand_event_and_media_01.jpg",
+    "original": "/assets/extracted/page-14-image-02-3076x2052.jpg",
+    "page": 14,
+    "width": 3076,
+    "height": 2052
+  },
+  {
+    "id": "brand_event_and_media_02",
+    "category": "brand_event_and_media",
+    "label": "Brand event and media coverage",
+    "src": "/assets/labeled/brand_event_and_media_02.jpg",
+    "original": "/assets/extracted/page-14-image-03-2929x1648.jpg",
+    "page": 14,
+    "width": 2929,
+    "height": 1648
+  },
+  {
+    "id": "brand_event_and_media_03",
+    "category": "brand_event_and_media",
+    "label": "Brand event and media coverage",
+    "src": "/assets/labeled/brand_event_and_media_03.jpg",
+    "original": "/assets/extracted/page-14-image-04-1890x1533.jpg",
+    "page": 14,
+    "width": 1890,
+    "height": 1533
+  },
+  {
+    "id": "brand_event_and_media_04",
+    "category": "brand_event_and_media",
+    "label": "Brand event and media coverage",
+    "src": "/assets/labeled/brand_event_and_media_04.jpg",
+    "original": "/assets/extracted/page-14-image-05-369x190.jpg",
+    "page": 14,
+    "width": 369,
+    "height": 190
+  },
+  {
+    "id": "brand_event_and_media_05",
+    "category": "brand_event_and_media",
+    "label": "Brand event and media coverage",
+    "src": "/assets/labeled/brand_event_and_media_05.jpg",
+    "original": "/assets/extracted/page-14-image-07-246x187.jpg",
+    "page": 14,
+    "width": 246,
+    "height": 187
+  },
+  {
+    "id": "brand_event_and_media_06",
+    "category": "brand_event_and_media",
+    "label": "Brand event and media coverage",
+    "src": "/assets/labeled/brand_event_and_media_06.jpg",
+    "original": "/assets/extracted/page-14-image-10-247x189.jpg",
+    "page": 14,
+    "width": 247,
+    "height": 189
+  },
+  {
+    "id": "brand_event_and_media_07",
+    "category": "brand_event_and_media",
+    "label": "Brand event and media coverage",
+    "src": "/assets/labeled/brand_event_and_media_07.jpg",
+    "original": "/assets/extracted/page-14-image-11-1104x189.jpg",
+    "page": 14,
+    "width": 1104,
+    "height": 189
+  },
+  {
+    "id": "brand_event_and_media_08",
+    "category": "brand_event_and_media",
+    "label": "Brand event and media coverage",
+    "src": "/assets/labeled/brand_event_and_media_08.jpg",
+    "original": "/assets/extracted/page-14-image-12-5377x1280.jpg",
+    "page": 14,
+    "width": 5377,
+    "height": 1280
+  },
+  {
+    "id": "partnership_signing_01",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_01.jpg",
+    "original": "/assets/extracted/page-15-image-02-2025x1139.jpg",
+    "page": 15,
+    "width": 2025,
+    "height": 1139
+  },
+  {
+    "id": "partnership_signing_02",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_02.jpg",
+    "original": "/assets/extracted/page-15-image-03-2016x1134.jpg",
+    "page": 15,
+    "width": 2016,
+    "height": 1134
+  },
+  {
+    "id": "partnership_signing_03",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_03.jpg",
+    "original": "/assets/extracted/page-15-image-04-1708x902.jpg",
+    "page": 15,
+    "width": 1708,
+    "height": 902
+  },
+  {
+    "id": "partnership_signing_04",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_04.jpg",
+    "original": "/assets/extracted/page-15-image-05-2807x1579.jpg",
+    "page": 15,
+    "width": 2807,
+    "height": 1579
+  },
+  {
+    "id": "partnership_signing_05",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_05.jpg",
+    "original": "/assets/extracted/page-15-image-06-2800x1575.jpg",
+    "page": 15,
+    "width": 2800,
+    "height": 1575
+  },
+  {
+    "id": "partnership_signing_06",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_06.jpg",
+    "original": "/assets/extracted/page-15-image-07-2800x1575.jpg",
+    "page": 15,
+    "width": 2800,
+    "height": 1575
+  },
+  {
+    "id": "partnership_signing_07",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_07.jpg",
+    "original": "/assets/extracted/page-15-image-08-960x1125.jpg",
+    "page": 15,
+    "width": 960,
+    "height": 1125
+  },
+  {
+    "id": "partnership_signing_08",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_08.jpg",
+    "original": "/assets/extracted/page-15-image-09-1093x199.jpg",
+    "page": 15,
+    "width": 1093,
+    "height": 199
+  },
+  {
+    "id": "partnership_signing_09",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_09.jpg",
+    "original": "/assets/extracted/page-15-image-10-1280x1707.jpg",
+    "page": 15,
+    "width": 1280,
+    "height": 1707
+  },
+  {
+    "id": "partnership_signing_10",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_10.jpg",
+    "original": "/assets/extracted/page-15-image-11-1280x1280.jpg",
+    "page": 15,
+    "width": 1280,
+    "height": 1280
+  },
+  {
+    "id": "partnership_signing_11",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_11.jpg",
+    "original": "/assets/extracted/page-15-image-12-1727x1204.jpg",
+    "page": 15,
+    "width": 1727,
+    "height": 1204
+  },
+  {
+    "id": "partnership_signing_12",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_12.jpg",
+    "original": "/assets/extracted/page-15-image-13-1651x929.jpg",
+    "page": 15,
+    "width": 1651,
+    "height": 929
+  },
+  {
+    "id": "partnership_signing_13",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_13.jpg",
+    "original": "/assets/extracted/page-15-image-14-1670x940.jpg",
+    "page": 15,
+    "width": 1670,
+    "height": 940
+  },
+  {
+    "id": "partnership_signing_14",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_14.jpg",
+    "original": "/assets/extracted/page-15-image-15-1604x902.jpg",
+    "page": 15,
+    "width": 1604,
+    "height": 902
+  },
+  {
+    "id": "partnership_signing_15",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_15.jpg",
+    "original": "/assets/extracted/page-15-image-16-1605x903.jpg",
+    "page": 15,
+    "width": 1605,
+    "height": 903
+  },
+  {
+    "id": "partnership_signing_16",
+    "category": "partnership_signing",
+    "label": "Partnership signing ceremony",
+    "src": "/assets/labeled/partnership_signing_16.jpg",
+    "original": "/assets/extracted/page-15-image-17-1500x1125.jpg",
+    "page": 15,
+    "width": 1500,
+    "height": 1125
+  },
+  {
+    "id": "conference_and_promotion_01",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_01.jpg",
+    "original": "/assets/extracted/page-16-image-02-1669x1125.jpg",
+    "page": 16,
+    "width": 1669,
+    "height": 1125
+  },
+  {
+    "id": "conference_and_promotion_02",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_02.jpg",
+    "original": "/assets/extracted/page-16-image-03-1639x1254.jpg",
+    "page": 16,
+    "width": 1639,
+    "height": 1254
+  },
+  {
+    "id": "conference_and_promotion_03",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_03.jpg",
+    "original": "/assets/extracted/page-16-image-04-1689x1125.jpg",
+    "page": 16,
+    "width": 1689,
+    "height": 1125
+  },
+  {
+    "id": "conference_and_promotion_04",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_04.jpg",
+    "original": "/assets/extracted/page-16-image-05-219x1125.jpg",
+    "page": 16,
+    "width": 219,
+    "height": 1125
+  },
+  {
+    "id": "conference_and_promotion_05",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_05.jpg",
+    "original": "/assets/extracted/page-16-image-06-1924x1280.jpg",
+    "page": 16,
+    "width": 1924,
+    "height": 1280
+  },
+  {
+    "id": "conference_and_promotion_06",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_06.jpg",
+    "original": "/assets/extracted/page-16-image-07-1920x1280.jpg",
+    "page": 16,
+    "width": 1920,
+    "height": 1280
+  },
+  {
+    "id": "conference_and_promotion_07",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_07.jpg",
+    "original": "/assets/extracted/page-16-image-08-1920x1280.jpg",
+    "page": 16,
+    "width": 1920,
+    "height": 1280
+  },
+  {
+    "id": "conference_and_promotion_08",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_08.jpg",
+    "original": "/assets/extracted/page-16-image-09-1600x1065.jpg",
+    "page": 16,
+    "width": 1600,
+    "height": 1065
+  },
+  {
+    "id": "conference_and_promotion_09",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_09.jpg",
+    "original": "/assets/extracted/page-16-image-10-2527x1514.jpg",
+    "page": 16,
+    "width": 2527,
+    "height": 1514
+  },
+  {
+    "id": "conference_and_promotion_10",
+    "category": "conference_and_promotion",
+    "label": "Conference and promotion event",
+    "src": "/assets/labeled/conference_and_promotion_10.jpg",
+    "original": "/assets/extracted/page-16-image-11-1280x969.jpg",
+    "page": 16,
+    "width": 1280,
+    "height": 969
+  },
+  {
+    "id": "traveler_group_gallery_01",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_01.jpg",
+    "original": "/assets/extracted/page-17-image-03-1620x1181.jpg",
+    "page": 17,
+    "width": 1620,
+    "height": 1181
+  },
+  {
+    "id": "traveler_group_gallery_02",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_02.jpg",
+    "original": "/assets/extracted/page-17-image-04-1440x1080.jpg",
+    "page": 17,
+    "width": 1440,
+    "height": 1080
+  },
+  {
+    "id": "traveler_group_gallery_03",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_03.jpg",
+    "original": "/assets/extracted/page-17-image-05-1628x1221.jpg",
+    "page": 17,
+    "width": 1628,
+    "height": 1221
+  },
+  {
+    "id": "traveler_group_gallery_04",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_04.jpg",
+    "original": "/assets/extracted/page-17-image-06-1569x1280.jpg",
+    "page": 17,
+    "width": 1569,
+    "height": 1280
+  },
+  {
+    "id": "traveler_group_gallery_05",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_05.jpg",
+    "original": "/assets/extracted/page-17-image-07-1528x1147.jpg",
+    "page": 17,
+    "width": 1528,
+    "height": 1147
+  },
+  {
+    "id": "traveler_group_gallery_06",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_06.jpg",
+    "original": "/assets/extracted/page-17-image-08-1562x1173.jpg",
+    "page": 17,
+    "width": 1562,
+    "height": 1173
+  },
+  {
+    "id": "traveler_group_gallery_07",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_07.jpg",
+    "original": "/assets/extracted/page-17-image-09-1440x1054.jpg",
+    "page": 17,
+    "width": 1440,
+    "height": 1054
+  },
+  {
+    "id": "traveler_group_gallery_08",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_08.jpg",
+    "original": "/assets/extracted/page-17-image-10-1441x1080.jpg",
+    "page": 17,
+    "width": 1441,
+    "height": 1080
+  },
+  {
+    "id": "traveler_group_gallery_09",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_09.jpg",
+    "original": "/assets/extracted/page-17-image-11-1654x1241.jpg",
+    "page": 17,
+    "width": 1654,
+    "height": 1241
+  },
+  {
+    "id": "traveler_group_gallery_10",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_10.jpg",
+    "original": "/assets/extracted/page-17-image-12-1500x1125.jpg",
+    "page": 17,
+    "width": 1500,
+    "height": 1125
+  },
+  {
+    "id": "traveler_group_gallery_11",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_11.jpg",
+    "original": "/assets/extracted/page-17-image-13-1734x1156.jpg",
+    "page": 17,
+    "width": 1734,
+    "height": 1156
+  },
+  {
+    "id": "traveler_group_gallery_12",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_12.jpg",
+    "original": "/assets/extracted/page-17-image-14-1655x1241.jpg",
+    "page": 17,
+    "width": 1655,
+    "height": 1241
+  },
+  {
+    "id": "traveler_group_gallery_13",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_13.jpg",
+    "original": "/assets/extracted/page-18-image-02-3438x2292.jpg",
+    "page": 18,
+    "width": 3438,
+    "height": 2292
+  },
+  {
+    "id": "traveler_group_gallery_14",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_14.jpg",
+    "original": "/assets/extracted/page-18-image-03-1920x954.jpg",
+    "page": 18,
+    "width": 1920,
+    "height": 954
+  },
+  {
+    "id": "traveler_group_gallery_15",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_15.jpg",
+    "original": "/assets/extracted/page-18-image-04-598x398.jpg",
+    "page": 18,
+    "width": 598,
+    "height": 398
+  },
+  {
+    "id": "traveler_group_gallery_16",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_16.jpg",
+    "original": "/assets/extracted/page-18-image-05-597x563.jpg",
+    "page": 18,
+    "width": 597,
+    "height": 563
+  },
+  {
+    "id": "traveler_group_gallery_17",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_17.jpg",
+    "original": "/assets/extracted/page-18-image-06-956x708.jpg",
+    "page": 18,
+    "width": 956,
+    "height": 708
+  },
+  {
+    "id": "traveler_group_gallery_18",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_18.jpg",
+    "original": "/assets/extracted/page-18-image-07-574x389.jpg",
+    "page": 18,
+    "width": 574,
+    "height": 389
+  },
+  {
+    "id": "traveler_group_gallery_19",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_19.jpg",
+    "original": "/assets/extracted/page-18-image-08-1644x687.jpg",
+    "page": 18,
+    "width": 1644,
+    "height": 687
+  },
+  {
+    "id": "traveler_group_gallery_20",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_20.jpg",
+    "original": "/assets/extracted/page-18-image-09-1570x1178.jpg",
+    "page": 18,
+    "width": 1570,
+    "height": 1178
+  },
+  {
+    "id": "traveler_group_gallery_21",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_21.jpg",
+    "original": "/assets/extracted/page-18-image-10-553x415.jpg",
+    "page": 18,
+    "width": 553,
+    "height": 415
+  },
+  {
+    "id": "traveler_group_gallery_22",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_22.jpg",
+    "original": "/assets/extracted/page-18-image-11-1285x964.jpg",
+    "page": 18,
+    "width": 1285,
+    "height": 964
+  },
+  {
+    "id": "traveler_group_gallery_23",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_23.jpg",
+    "original": "/assets/extracted/page-18-image-12-553x415.jpg",
+    "page": 18,
+    "width": 553,
+    "height": 415
+  },
+  {
+    "id": "traveler_group_gallery_24",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_24.jpg",
+    "original": "/assets/extracted/page-18-image-13-882x397.jpg",
+    "page": 18,
+    "width": 882,
+    "height": 397
+  },
+  {
+    "id": "traveler_group_gallery_25",
+    "category": "traveler_group_gallery",
+    "label": "Traveler group gallery",
+    "src": "/assets/labeled/traveler_group_gallery_25.jpg",
+    "original": "/assets/extracted/page-18-image-14-470x263.jpg",
+    "page": 18,
+    "width": 470,
+    "height": 263
+  },
+  {
+    "id": "brochure_asset_26",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_26.jpg",
+    "original": "/assets/extracted/page-20-image-01-594x139.jpg",
+    "page": 20,
+    "width": 594,
+    "height": 139
+  },
+  {
+    "id": "brochure_asset_27",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_27.jpg",
+    "original": "/assets/extracted/page-20-image-03-344x140.jpg",
+    "page": 20,
+    "width": 344,
+    "height": 140
+  },
+  {
+    "id": "brochure_asset_28",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_28.jpg",
+    "original": "/assets/extracted/page-20-image-04-1201x140.jpg",
+    "page": 20,
+    "width": 1201,
+    "height": 140
+  },
+  {
+    "id": "brochure_asset_29",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_29.jpg",
+    "original": "/assets/extracted/page-20-image-05-432x433.jpg",
+    "page": 20,
+    "width": 432,
+    "height": 433
+  },
+  {
+    "id": "branch_profile_or_destination_01",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_01.jpg",
+    "original": "/assets/extracted/page-20-image-06-789x1505.jpg",
+    "page": 20,
+    "width": 789,
+    "height": 1505
+  },
+  {
+    "id": "brochure_asset_30",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_30.jpg",
+    "original": "/assets/extracted/page-20-image-07-475x309.jpg",
+    "page": 20,
+    "width": 475,
+    "height": 309
+  },
+  {
+    "id": "branch_profile_or_destination_02",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_02.jpg",
+    "original": "/assets/extracted/page-20-image-08-721x1369.jpg",
+    "page": 20,
+    "width": 721,
+    "height": 1369
+  },
+  {
+    "id": "brochure_asset_31",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_31.jpg",
+    "original": "/assets/extracted/page-21-image-01-766x140.jpg",
+    "page": 21,
+    "width": 766,
+    "height": 140
+  },
+  {
+    "id": "brochure_asset_32",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_32.jpg",
+    "original": "/assets/extracted/page-21-image-03-516x143.jpg",
+    "page": 21,
+    "width": 516,
+    "height": 143
+  },
+  {
+    "id": "brochure_asset_33",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_33.jpg",
+    "original": "/assets/extracted/page-21-image-04-485x516.jpg",
+    "page": 21,
+    "width": 485,
+    "height": 516
+  },
+  {
+    "id": "branch_profile_or_destination_03",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_03.jpg",
+    "original": "/assets/extracted/page-21-image-05-1420x2709.jpg",
+    "page": 21,
+    "width": 1420,
+    "height": 2709
+  },
+  {
+    "id": "brochure_asset_34",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_34.jpg",
+    "original": "/assets/extracted/page-21-image-06-475x309.jpg",
+    "page": 21,
+    "width": 475,
+    "height": 309
+  },
+  {
+    "id": "brochure_asset_35",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_35.jpg",
+    "original": "/assets/extracted/page-22-image-02-680x140.jpg",
+    "page": 22,
+    "width": 680,
+    "height": 140
+  },
+  {
+    "id": "brochure_asset_36",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_36.jpg",
+    "original": "/assets/extracted/page-22-image-04-515x140.jpg",
+    "page": 22,
+    "width": 515,
+    "height": 140
+  },
+  {
+    "id": "brochure_asset_37",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_37.jpg",
+    "original": "/assets/extracted/page-22-image-06-341x142.jpg",
+    "page": 22,
+    "width": 341,
+    "height": 142
+  },
+  {
+    "id": "branch_profile_or_destination_04",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_04.jpg",
+    "original": "/assets/extracted/page-22-image-07-1421x2710.jpg",
+    "page": 22,
+    "width": 1421,
+    "height": 2710
+  },
+  {
+    "id": "branch_profile_or_destination_05",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_05.jpg",
+    "original": "/assets/extracted/page-22-image-08-721x1369.jpg",
+    "page": 22,
+    "width": 721,
+    "height": 1369
+  },
+  {
+    "id": "brochure_asset_38",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_38.jpg",
+    "original": "/assets/extracted/page-22-image-09-995x1006.jpg",
+    "page": 22,
+    "width": 995,
+    "height": 1006
+  },
+  {
+    "id": "brochure_asset_39",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_39.jpg",
+    "original": "/assets/extracted/page-23-image-02-594x139.jpg",
+    "page": 23,
+    "width": 594,
+    "height": 139
+  },
+  {
+    "id": "brochure_asset_40",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_40.jpg",
+    "original": "/assets/extracted/page-23-image-04-337x138.jpg",
+    "page": 23,
+    "width": 337,
+    "height": 138
+  },
+  {
+    "id": "brochure_asset_41",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_41.jpg",
+    "original": "/assets/extracted/page-23-image-06-430x140.jpg",
+    "page": 23,
+    "width": 430,
+    "height": 140
+  },
+  {
+    "id": "brochure_asset_42",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_42.jpg",
+    "original": "/assets/extracted/page-23-image-07-679x661.jpg",
+    "page": 23,
+    "width": 679,
+    "height": 661
+  },
+  {
+    "id": "branch_profile_or_destination_06",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_06.jpg",
+    "original": "/assets/extracted/page-23-image-08-379x724.jpg",
+    "page": 23,
+    "width": 379,
+    "height": 724
+  },
+  {
+    "id": "brochure_asset_43",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_43.jpg",
+    "original": "/assets/extracted/page-24-image-03-594x139.jpg",
+    "page": 24,
+    "width": 594,
+    "height": 139
+  },
+  {
+    "id": "brochure_asset_44",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_44.jpg",
+    "original": "/assets/extracted/page-24-image-04-771x139.jpg",
+    "page": 24,
+    "width": 771,
+    "height": 139
+  },
+  {
+    "id": "brochure_asset_45",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_45.jpg",
+    "original": "/assets/extracted/page-24-image-05-430x402.jpg",
+    "page": 24,
+    "width": 430,
+    "height": 402
+  },
+  {
+    "id": "branch_profile_or_destination_07",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_07.jpg",
+    "original": "/assets/extracted/page-24-image-06-797x1523.jpg",
+    "page": 24,
+    "width": 797,
+    "height": 1523
+  },
+  {
+    "id": "branch_profile_or_destination_08",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_08.jpg",
+    "original": "/assets/extracted/page-24-image-07-721x1369.jpg",
+    "page": 24,
+    "width": 721,
+    "height": 1369
+  },
+  {
+    "id": "brochure_asset_46",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_46.jpg",
+    "original": "/assets/extracted/page-25-image-02-1418x1890.jpg",
+    "page": 25,
+    "width": 1418,
+    "height": 1890
+  },
+  {
+    "id": "brochure_asset_47",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_47.jpg",
+    "original": "/assets/extracted/page-25-image-03-594x139.jpg",
+    "page": 25,
+    "width": 594,
+    "height": 139
+  },
+  {
+    "id": "brochure_asset_48",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_48.jpg",
+    "original": "/assets/extracted/page-25-image-04-946x139.jpg",
+    "page": 25,
+    "width": 946,
+    "height": 139
+  },
+  {
+    "id": "branch_profile_or_destination_09",
+    "category": "branch_profile_or_destination",
+    "label": "Branch profile or destination poster",
+    "src": "/assets/labeled/branch_profile_or_destination_09.jpg",
+    "original": "/assets/extracted/page-25-image-05-1279x1810.jpg",
+    "page": 25,
+    "width": 1279,
+    "height": 1810
+  },
+  {
+    "id": "brochure_asset_49",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_49.jpg",
+    "original": "/assets/extracted/page-25-image-06-537x559.jpg",
+    "page": 25,
+    "width": 537,
+    "height": 559
+  },
+  {
+    "id": "brochure_asset_50",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_50.jpg",
+    "original": "/assets/extracted/page-26-image-01-2933x1649.jpg",
+    "page": 26,
+    "width": 2933,
+    "height": 1649
+  },
+  {
+    "id": "brochure_asset_51",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_51.jpg",
+    "original": "/assets/extracted/page-26-image-02-1673x1497.jpg",
+    "page": 26,
+    "width": 1673,
+    "height": 1497
+  },
+  {
+    "id": "brochure_asset_52",
+    "category": "brochure_asset",
+    "label": "Brochure asset",
+    "src": "/assets/labeled/brochure_asset_52.jpg",
+    "original": "/assets/extracted/page-26-image-03-1890x1890.jpg",
+    "page": 26,
+    "width": 1890,
+    "height": 1890
+  }
+]
