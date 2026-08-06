@@ -228,7 +228,7 @@
       <section id="gallery" class="section gallery-section reveal">
         <div class="section-heading">
           <p class="eyebrow">Gallery</p>
-          <h2>Real company travel photos and event pages from the PDF.</h2>
+          <h2>Travel with us.</h2>
         </div>
         <div class="gallery-grid">
           <figure v-for="image in galleryImages" :key="image.src" class="gallery-card">
