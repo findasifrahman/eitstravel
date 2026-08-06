@@ -354,10 +354,10 @@ const heroSlides = [
 ]
 
 const services = [
-  { icon: Plane, image: '/assets/labeled/tour_product_poster_05.jpg', alt: 'Russia outbound product poster extracted from PDF', title: 'Outbound and Domestic Tours', text: 'Russia, Europe, Southeast Asia, domestic China, and private group itineraries.' },
-  { icon: Ship, image: '/assets/labeled/tour_product_poster_10.jpg', alt: 'Royal Caribbean cruise poster extracted from PDF', title: 'Cruises and Charter Travel', text: 'Cruise programs, charter resources, island routes, and premium sea-based journeys.' },
-  { icon: BriefcaseBusiness, image: '/assets/labeled/brand_event_and_media_01.jpg', alt: 'Corporate event photo extracted from PDF', title: 'Corporate Travel', text: 'Business trips, conferences, meetings, exhibitions, and team-building travel.' },
-  { icon: Landmark, image: '/assets/labeled/tour_product_poster_04.jpg', alt: 'Europe study and travel poster extracted from PDF', title: 'Study and Visa Support', text: 'Study tours, camps, overseas education support, destination planning, and visa coordination.' },
+  { icon: Plane, image: '/assets/ai-services/outbound-tours.png', alt: 'Chinese travelers receiving outbound tour support at the airport', title: 'Outbound and Domestic Tours', text: 'Russia, Europe, Southeast Asia, domestic China, and private group itineraries.' },
+  { icon: Ship, image: '/assets/ai-services/cruise-charter.png', alt: 'Chinese family boarding a cruise with red luggage', title: 'Cruises and Charter Travel', text: 'Cruise programs, charter resources, island routes, and premium sea-based journeys.' },
+  { icon: BriefcaseBusiness, image: '/assets/ai-services/corporate-travel.png', alt: 'Chinese business travelers arriving at a conference hotel', title: 'Corporate Travel', text: 'Business trips, conferences, meetings, exhibitions, and team-building travel.' },
+  { icon: Landmark, image: '/assets/ai-services/study-visa.png', alt: 'Chinese family consulting a study tour and visa advisor', title: 'Study and Visa Support', text: 'Study tours, camps, overseas education support, destination planning, and visa coordination.' },
   { icon: Palmtree, image: '/assets/labeled/tour_product_poster_08.jpg', alt: 'Phuket custom travel poster extracted from PDF', title: 'Custom Experiences', text: 'Wellness stays, outdoor travel, yacht events, road trips, and bespoke itineraries.' },
   { icon: Building2, image: '/assets/display/office-reception.jpg', alt: 'EITS Travel office extracted from PDF', title: 'Partner Operations', text: 'Branch support, multi-brand operations, hotels, cars, ground handling, and transfers.' },
 ]
@@ -510,13 +510,16 @@ const onScroll = () => {
   hasScrolled.value = window.scrollY > 18
   document.querySelectorAll('.reveal').forEach((node) => {
     const rect = node.getBoundingClientRect()
-    if (rect.top < window.innerHeight * 0.86) node.classList.add('visible')
+    if (rect.top < window.innerHeight * 0.94 && rect.bottom > 0) node.classList.add('visible')
   })
 }
 
 onMounted(() => {
   onScroll()
+  requestAnimationFrame(onScroll)
+  window.setTimeout(onScroll, 350)
   window.addEventListener('scroll', onScroll, { passive: true })
+  window.addEventListener('hashchange', onScroll)
   slideTimer = window.setInterval(() => {
     activeSlide.value = (activeSlide.value + 1) % heroSlides.length
   }, 5200)
@@ -524,6 +527,7 @@ onMounted(() => {
 
 onUnmounted(() => {
   window.removeEventListener('scroll', onScroll)
+  window.removeEventListener('hashchange', onScroll)
   window.clearInterval(slideTimer)
   document.body.classList.remove('modal-open')
 })

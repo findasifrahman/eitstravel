@@ -62,7 +62,7 @@ a {
 .topbar.scrolled {
   min-height: 70px;
   background: rgba(255, 255, 255, 0.96);
-  color: var(--ink);
+  color: var(--deep-red);
   box-shadow: 0 14px 36px rgba(50, 0, 5, 0.12);
   backdrop-filter: blur(16px);
 }
@@ -93,6 +93,7 @@ a {
 }
 
 .desktop-nav a {
+  color: currentColor;
   opacity: 0.88;
   transition: color 0.25s ease, opacity 0.25s ease;
 }
@@ -104,6 +105,11 @@ a {
 
 .topbar.scrolled .desktop-nav a:hover {
   color: var(--red);
+}
+
+.topbar.scrolled .brand span,
+.topbar.scrolled .desktop-nav a {
+  color: var(--deep-red);
 }
 
 .call-chip {
@@ -121,7 +127,7 @@ a {
 
 .hero {
   position: relative;
-  min-height: 100svh;
+  min-height: 75svh;
   display: grid;
   align-items: center;
   isolation: isolate;
@@ -195,11 +201,20 @@ h1 {
 
 h2 {
   font-size: clamp(40px, 5.2vw, 82px);
+  color: var(--deep-red);
 }
 
 h3 {
   margin: 0;
+  color: var(--deep-red);
   font-size: 20px;
+}
+
+.hero h1,
+.red-band h2,
+.red-band h3,
+.service-card h3 {
+  color: var(--white);
 }
 
 .hero-copy p:not(.eyebrow) {
@@ -373,7 +388,7 @@ details {
 
 .service-card {
   overflow: hidden;
-  min-height: 540px;
+  min-height: 430px;
   padding: 0;
   border-color: rgba(255, 255, 255, 0.24);
   background: rgba(255, 255, 255, 0.1);
@@ -389,8 +404,8 @@ details {
 
 .service-card img {
   width: 100%;
-  height: 360px;
-  object-fit: contain;
+  height: 220px;
+  object-fit: cover;
   object-position: top center;
   background: rgba(255, 255, 255, 0.94);
 }
@@ -583,7 +598,7 @@ details {
   padding: 10px;
   border: 1px solid rgba(199, 9, 22, 0.18);
   border-radius: 8px;
-  color: var(--ink);
+  color: var(--deep-red);
   background: var(--white);
   font-size: 12px;
   font-weight: 800;
@@ -845,7 +860,7 @@ details {
 summary {
   cursor: pointer;
   padding: 22px 0;
-  color: var(--ink);
+  color: var(--deep-red);
   font-weight: 800;
 }
 
@@ -1034,7 +1049,7 @@ details p {
   }
 
   .hero {
-    min-height: 92svh;
+    min-height: 75svh;
   }
 
   .hero-copy {
@@ -1082,7 +1097,7 @@ details p {
   }
 
   .service-card img {
-    height: 420px;
+    height: 240px;
   }
 
   .org-visual,
