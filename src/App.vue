@@ -321,7 +321,7 @@ import {
   X,
 } from 'lucide-vue-next'
 
-const phone = '18907440808'
+const phone = '18620550063'
 const hasScrolled = ref(false)
 const activeSlide = ref(0)
 const lightboxImage = ref('')
@@ -459,7 +459,7 @@ const teamMembers = [
     name: 'Yin Guochen',
     focus: 'Malaysia Ground Services',
     image: '/assets/team/yin-guochen.jpg',
-    phone: '18907440808',
+    phone: '18620550063',
     summary: '30 years in tourism, covering domestic, inbound, outbound, and overseas ground handling with guides, operations staff, and a fleet of more than 100 vehicles.',
   },
   {
