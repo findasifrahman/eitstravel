@@ -881,7 +881,7 @@ details p {
   border-top: 1px solid var(--line);
 }
 
-.footer img {
+.footer-brand img {
   width: 72px;
   height: 72px;
   object-fit: contain;
@@ -1161,5 +1161,51 @@ details p {
     min-width: 0;
     font-size: 11px;
     font-weight: 800;
+  }
+}
+
+.footer-codes {
+  grid-column: 1 / -1;
+}
+
+.floating-codes {
+  display: none;
+}
+
+@media (min-width: 981px) {
+  .floating-codes {
+    display: block;
+    position: fixed;
+    bottom: 26px;
+    left: 24px;
+    z-index: 49;
+    padding: 12px;
+    background: white;
+    color: var(--deep-red);
+    border-radius: 16px;
+    box-shadow: 0 6px 32px rgb(0 0 0 / 18%);
+  }
+
+  .floating-codes strong {
+    display: block;
+    margin: 4px 4px 12px;
+  }
+
+  .floating-codes > button {
+    position: absolute;
+    top: 5px;
+    right: 6px;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 0;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  .footer-codes {
+    justify-self: center;
   }
 }

@@ -10,7 +10,7 @@
         <a v-for="item in navItems" :key="item.href" :href="item.href">{{ item.label }}</a>
       </nav>
 
-      <a class="call-chip" :href="`tel:${phone}`">
+      <a class="call-chip" :href="`tel:+86${phone}`">
         <Phone :size="18" />
         <span>{{ phone }}</span>
       </a>
@@ -268,20 +268,35 @@
       </div>
       <div>
         <h3>Social</h3>
-        <a href="https://facebook.com" target="_blank" rel="noreferrer">Facebook</a>
+        <a href="https://www.facebook.com/profile.php?id=61594406580244" target="_blank" rel="noreferrer">Facebook</a>
         <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
         <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
       </div>
       <div>
         <h3>Address</h3>
         <p>Guangzhou, Guangdong, China</p>
-        <a :href="`tel:${phone}`">{{ phone }}</a>
-        <a href="mailto:info@eitstravel.com">info@eitstravel.com</a>
+        <a :href="`tel:+86${phone}`">{{ phone }}</a>
+        <a href="mailto:eits0063@163.com">eits0063@163.com</a>
       </div>
+      <section class="footer-codes">
+        <h3>Scan to connect</h3>
+        <ContactCodes @expand="openLightbox" />
+      </section>
     </footer>
 
+    <aside v-if="showCodes" class="floating-codes" aria-label="Scan to connect">
+      <strong>Scan to connect</strong>
+      <button type="button" aria-label="Close QR codes" @click="showCodes = false">
+        <X :size="18" />
+      </button>
+      <ContactCodes @expand="openLightbox" />
+    </aside>
+
     <a class="whatsapp-float" :href="whatsappUrl" target="_blank" rel="noreferrer" aria-label="Contact EITS Travel on WhatsApp">
-      <MessageCircle :size="28" />
+      <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path fill-rule="evenodd" d="M12 .5a11.45 11.45 0 0 0-9.94 17.14L.45 23.55l6.05-1.59A11.45 11.45 0 1 0 12 .5Zm0 1.94a9.51 9.51 0 1 1-4.9 17.66l-.35-.2-3.53.92.94-3.44-.23-.37A9.51 9.51 0 0 1 12 2.44Z"/>
+        <path d="M8.2 6.4c-.32 0-.65.13-.92.43-.45.48-1.23 1.3-1.23 2.81 0 1.53 1.12 3.02 1.28 3.23.16.21 2.2 3.5 5.51 4.77 2.68 1.03 3.26.74 3.86.51.6-.23 1.94-1.03 2.2-2.04.27-1.02.27-1.32.19-1.5-.08-.17-.3-.25-.62-.41l-2.52-1.2c-.33-.12-.55-.18-.78.16l-1.13 1.39c-.2.23-.39.26-.72.1a9.27 9.27 0 0 1-4.12-3.61c-.18-.31 0-.48.15-.64.75-.85 1-1.19.8-1.67L9.2 6.82c-.17-.4-.4-.42-.58-.42Z"/>
+      </svg>
     </a>
 
     <nav class="mobile-tabs" aria-label="Mobile navigation">
@@ -302,6 +317,7 @@
 </template>
 
 <script setup>
+import ContactCodes from './ContactCodes.vue'
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import {
   BriefcaseBusiness,
@@ -312,7 +328,7 @@ import {
   Home,
   Images,
   Landmark,
-  MessageCircle,
+
   Palmtree,
   Phone,
   Plane,
@@ -321,14 +337,15 @@ import {
   X,
 } from 'lucide-vue-next'
 
-const phone = '18620550063'
+const phone = '19128900116'
+const showCodes = ref(true)
 const hasScrolled = ref(false)
 const activeSlide = ref(0)
 const lightboxImage = ref('')
 const lightboxTitle = ref('')
 let slideTimer
 
-const whatsappUrl = computed(() => `https://wa.me/${phone}?text=Hello%20EITS%20Travel%2C%20I%20would%20like%20to%20plan%20a%20trip.`)
+const whatsappUrl = computed(() => `https://wa.me/86${phone}?text=Hello%20EITS%20Travel%2C%20I%20would%20like%20to%20plan%20a%20trip.`)
 
 const navItems = [
   { label: 'Home', href: '#home' },
@@ -459,7 +476,7 @@ const teamMembers = [
     name: 'Yin Guochen',
     focus: 'Malaysia Ground Services',
     image: '/assets/team/yin-guochen.jpg',
-    phone: '18620550063',
+    phone,
     summary: '30 years in tourism, covering domestic, inbound, outbound, and overseas ground handling with guides, operations staff, and a fleet of more than 100 vehicles.',
   },
   {
