@@ -224,7 +224,6 @@
               <p class="eyebrow">{{ member.focus }}</p>
               <h3>{{ member.name }}</h3>
               <p>{{ member.summary }}</p>
-              <a :href="`tel:${member.phone}`">{{ member.phone }}</a>
             </div>
           </article>
         </div>
@@ -484,42 +483,36 @@ const teamMembers = [
     name: 'Yin Guochen',
     focus: 'Malaysia Ground Services',
     image: '/assets/team/yin-guochen.jpg',
-    phone,
     summary: '30 years in tourism, covering domestic, inbound, outbound, and overseas ground handling with guides, operations staff, and a fleet of more than 100 vehicles.',
   },
   {
     name: 'Zhao Shaohua',
     focus: 'Air Tickets And Corporate Travel',
     image: '/assets/team/zhao-shaohua.jpg',
-    phone: '18863981241',
     summary: '15 years focused on peer air-ticket resources and company custom travel, including team tickets, exhibitions, business visits, research travel, hotels, and visas.',
   },
   {
     name: 'Xu Xuexin',
     focus: 'Guangdong Hotels And Local Services',
     image: '/assets/team/xu-xuexin.jpg',
-    phone: '18665060985',
     summary: '15+ years in Guangdong hotel booking, hot springs, beach resorts, meeting hotels, villas, scenic tickets, yachts, dining, cars, and tailored routes.',
   },
   {
     name: 'Yang Nian',
     focus: 'Wellness Travel And Special Trains',
     image: '/assets/team/yang-nian.jpg',
-    phone: '13560287788',
     summary: 'Leads wellness-focused travel products, senior travel trains, cross-border trains, charter trains, global cruises, Vietnam, Laos, and wholesale routes.',
   },
   {
     name: 'Fan Zhen',
     focus: 'Indonesia And Bali',
     image: '/assets/team/fan-zhen.jpg',
-    phone: '18827785668',
     summary: '10+ years in Indonesia tourism, with Bali and Indonesia ground service, private tours, honeymoon trips, family study travel, volcano routes, and conference reception.',
   },
   {
     name: 'Guan Hua',
     focus: 'Thailand Ground Services',
     image: '/assets/team/guan-hua.jpg',
-    phone: '13677482575',
     summary: '21 years in tourism, supporting Bangkok and Pattaya ground handling, online-arrival groups, high-quality small groups, private small groups, and offline teams.',
   },
 ]

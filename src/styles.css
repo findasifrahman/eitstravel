@@ -751,13 +751,6 @@ details {
   line-height: 1.72;
 }
 
-.team-card a {
-  display: inline-flex;
-  margin-top: 10px;
-  color: var(--red);
-  font-weight: 800;
-}
-
 .image-stack {
   display: grid;
   grid-template-columns: 1fr 0.82fr;
