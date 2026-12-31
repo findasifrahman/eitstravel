@@ -10,10 +10,15 @@
         <a v-for="item in navItems" :key="item.href" :href="item.href">{{ item.label }}</a>
       </nav>
 
-      <a class="call-chip" :href="`tel:+86${phone}`">
-        <Phone :size="18" />
-        <span>{{ phone }}</span>
-      </a>
+      <div class="header-actions">
+        <a class="facebook-link" :href="facebookUrl" target="_blank" rel="noreferrer" aria-label="EITS Travel on Facebook">
+          <Facebook :size="22" fill="currentColor" aria-hidden="true" />
+        </a>
+        <a class="call-chip" :href="`tel:+86${phone}`">
+          <Phone :size="18" />
+          <span>{{ phone }}</span>
+        </a>
+      </div>
     </header>
 
     <main id="home">
@@ -266,11 +271,11 @@
         <h3>Quick Links</h3>
         <a v-for="item in navItems" :key="`footer-${item.href}`" :href="item.href">{{ item.label }}</a>
       </div>
-      <div>
+      <div class="social-links">
         <h3>Social</h3>
-        <a href="https://www.facebook.com/profile.php?id=61594406580244" target="_blank" rel="noreferrer">Facebook</a>
-        <a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram</a>
-        <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a :href="facebookUrl" target="_blank" rel="noreferrer"><Facebook :size="18" aria-hidden="true" />Facebook</a>
+        <a href="https://instagram.com" target="_blank" rel="noreferrer"><Instagram :size="18" aria-hidden="true" />Instagram</a>
+        <a href="https://linkedin.com" target="_blank" rel="noreferrer"><Linkedin :size="18" aria-hidden="true" />LinkedIn</a>
       </div>
       <div>
         <h3>Address</h3>
@@ -325,10 +330,12 @@ import {
   Camera,
   CircleHelp,
   Compass,
+  Facebook,
   Home,
   Images,
+  Instagram,
   Landmark,
-
+  Linkedin,
   Palmtree,
   Phone,
   Plane,
@@ -338,6 +345,7 @@ import {
 } from 'lucide-vue-next'
 
 const phone = '19128900116'
+const facebookUrl = 'https://www.facebook.com/profile.php?id=61594406580244'
 const showCodes = ref(true)
 const hasScrolled = ref(false)
 const activeSlide = ref(0)
